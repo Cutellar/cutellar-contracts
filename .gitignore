@@ -1,0 +1,24 @@
+# Rust / WASM build artifacts
+/target/
+**/target/
+
+# Cargo lock (keep in workspace root for binaries, ignore for libraries)
+Cargo.lock
+
+# Soroban test snapshots
+**/test_snapshots/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local

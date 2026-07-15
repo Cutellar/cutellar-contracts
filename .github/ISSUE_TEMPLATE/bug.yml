@@ -1,0 +1,41 @@
+name: Bug Report
+description: Report a bug in Cutellar contracts
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can this be reproduced?
+      placeholder: |
+        1. Deploy contract with ...
+        2. Call initialize with ...
+        3. Call buy_asset with ...
+        4. Observe error ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Rust version, Stellar CLI version, network (testnet/mainnet)
+      placeholder: |
+        - Rust: 1.81.0
+        - Stellar CLI: x.x.x
+        - Network: testnet
+    validations:
+      required: false
