@@ -1,6 +1,6 @@
 # Cutellar Contracts
 
-[![CI](https://github.com/majormaxx/cutellar-contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/majormaxx/cutellar-contracts/actions/workflows/ci.yml)
+[![CI](https://github.com/Cutellar/cutellar-contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/Cutellar/cutellar-contracts/actions/workflows/ci.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-1.81+-orange.svg)](https://www.rust-lang.org/)
 [![Soroban](https://img.shields.io/badge/Soroban-SDK%2027.0-9B59B6.svg)](https://soroban.stellar.org/)
